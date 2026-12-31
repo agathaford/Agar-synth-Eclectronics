@@ -4,7 +4,7 @@ A portable synthesizer with ADSR control and a built-in keyboard.
 
 ![Image of assembled PCB](assembled_PCB.jpg)
 
-**Status**: The first version of the PCB has been assembled and tested. Overall, it works! While keyboard, ADSR and waveform selection have been implemented, more functionality can be added in software such as an arpeggiator, polyphony, transposition, and sequencing. The hardware could be improved in a future revision by routing traces for capacitive touch buttons farther from the pads, switching capacitive touch ICs to something like the AT42QT2120 (since the MPR121 is being discontinued), and considering UI while doing layout.
+**Status**: The first version of the PCB has been assembled and tested. Overall, it works! While keyboard, ADSR and waveform selection have been implemented, more functionality can be added in software such as an arpeggiator, polyphony, transposition, and sequencing. Additionally, not all user interface components have been programmed, such as potentiometers, some capacitive touch buttons, and some LEDs. The hardware could be improved in a future revision by routing traces for capacitive touch buttons farther from the pads, switching capacitive touch ICs to something like the AT42QT2120 (since the MPR121 is being discontinued), and considering UI while doing layout.
 
 
 ## Features & Specs
@@ -27,7 +27,7 @@ A portable synthesizer with ADSR control and a built-in keyboard.
 ```
 
 ## Bill of Materials (BOM)
-For the full component list with part numbers, see `AGAR_BOM.csv`(AGAR_BOM.csv)
+For the full component list with part numbers, see `AGAR_BOM.csv`
 
 ## Firmware & Setup
 1. Open the project in `main/pcb_working/main_IC_Mozzi_Adsr_test.ino` using the Arduino IDE
